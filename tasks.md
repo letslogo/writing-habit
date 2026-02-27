@@ -10,7 +10,34 @@ Each task is one discrete unit of work for an AI agent. Complete tasks in order 
 - [ ] **0.2** — Generate mockup: Sidebar (overlay drawer, notes list with title + date, New Note button, Stats + Settings nav)
 - [ ] **0.3** — Generate mockup: Stats Screen (52-week heatmap, current streak, longest streak, total words, total days)
 - [ ] **0.4** — Generate mockup: Settings Screen (dark mode selector, daily goal input, sound toggle, export button)
-- [ ] **0.5** ⚠️ USER APPROVAL GATE — Present all 4 mockups for review. Do not proceed to Phase 1 until the user approves the visual direction.
+- [ ] **0.5** ⚠️ USER APPROVAL GATE — User reviews all 4 mockups and approves visual direction. Do not proceed to Phase 1 until approved.
+
+### Required Design Deliverables (output of Phase 0)
+
+All design files must be saved to a `/design` folder in the project root before Phase 1 begins:
+
+```
+/design/
+  editor-view.png
+  sidebar.png
+  stats-screen.png
+  settings-screen.png
+  design-spec.md
+```
+
+**`design-spec.md` must include:**
+
+| Section | What to capture |
+|---|---|
+| **Colors** | Hex/HSL values for every color — background, surface, text, accent, muted — for both light and dark mode |
+| **Typography** | Font family, sizes per element (body, heading, caption, label), weights, line heights |
+| **Spacing** | Base spacing unit and scale (e.g., 4px or 8px base) |
+| **Border radius** | Values used on cards, inputs, buttons |
+| **Shadows** | Any `box-shadow` values |
+| **Transitions** | Duration + easing for all animations (sidebar slide, progress bar fill, etc.) |
+| **Component notes** | Screen-by-screen notes on anything not obvious from images (e.g., sidebar width, progress bar direction) |
+
+> Agents will use `design-spec.md` as the source of truth for all values in `tokens.css` and component CSS. No design decisions should be made during implementation.
 
 ---
 
