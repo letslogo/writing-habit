@@ -61,7 +61,8 @@ All design files must be saved to a `/design` folder in the project root before 
   - [ ] **1.8.3** — `getAllStats()` — fetch all records
 - [ ] **1.9** — Create `src/db/settings.js` — `getSetting(key)`, `setSetting(key, value)`; defaults: `{ goal: 200, darkMode: 'system', soundEnabled: true }`
 - [ ] **1.10** — Create `src/context/SettingsContext.jsx` — loads settings from DB on mount, applies `data-theme` to `<html>`, exposes `updateSetting(key, value)`
-- [ ] **1.11** — Create `src/App.jsx` — router with routes: `/` (redirect to recent note), `/note/:id` → `EditorPage`, `/stats` → `StatsPage`, `/settings` → `SettingsPage`
+- [ ] **1.11** - Create src/App.jsx - router with routes: / (conditional redirect: onboarding or recent note), /onboarding -> OnboardingPage, /note/:id -> EditorPage, /stats -> StatsPage, /settings -> SettingsPage
+- [ ] **1.12** - Extend src/db/settings.js defaults with onboardingComplete: false; persist/read this value
 
 ---
 
@@ -132,6 +133,9 @@ All design files must be saved to a `/design` folder in the project root before 
   - [ ] **5.2.2** — Daily goal number input (saves on blur)
   - [ ] **5.2.3** — Sound toggle
   - [ ] **5.2.4** — Export button (calls `exportData`)
+- [ ] **5.3** - Create src/pages/OnboardingPage.jsx (single screen, first launch only):
+  - [ ] **5.3.1** - Daily goal input (default 200), dark mode selector, and "Start Writing" CTA
+  - [ ] **5.3.2** - On submit: save goal/theme, set onboardingComplete: true, and navigate to most recent note (or create one)
 
 ---
 
@@ -156,4 +160,4 @@ All design files must be saved to a `/design` folder in the project root before 
 
 ---
 
-*38 top-level tasks across 7 phases*
+*40 top-level tasks across 7 phases*

@@ -2,8 +2,8 @@
 
 ## Writing Habit App (Browser-Based, Offline-First)
 
-**Version:** MVP v1.1\
-**Last Updated:** 2026-02-27
+**Version:** MVP v1.2\
+**Last Updated:** 2026-03-05
 
 ------------------------------------------------------------------------
 
@@ -39,12 +39,12 @@ Minimal UI - Habit reinforcement through stats, not notifications
 
 # 2. Core Experience Summary
 
-Upon opening the app: - The most recently opened or edited note loads
-instantly\
+Upon opening the app:
+- On first launch only: user sees a one-screen onboarding flow to set daily goal and theme preference\
+- After onboarding (or on subsequent launches): the most recently opened or edited note loads instantly\
 - Writing is immediately enabled\
 - Daily word goal progress appears subtly in the writing interface\
-- Sidebar provides access to: - All notes - Create new note - Stats
-(heatmap-focused) - Settings
+- Sidebar provides access to: All notes, create new note, stats (heatmap-focused), and settings
 
 Users can: - Write offline - Organize notes in a flat list - See streak
 and word patterns over time - Write in Markdown via TipTap - Experience
@@ -171,6 +171,22 @@ Future (not MVP): - Sync to iCloud / Drive\
 
 ------------------------------------------------------------------------
 
+## 3.8 First-Launch Onboarding
+
+**Requirements:**
+- Shown once on first launch only\
+- Single screen (no carousel) with:
+  - Daily goal input (default 200 words)\
+  - Theme preference selector (system / light / dark)\
+  - "Start Writing" CTA\
+- On completion, persist onboarding completion state in local storage and route directly to editor on future launches
+
+**Non-Requirements:** - No tutorials\
+- No tooltips\
+- No sign-up/authentication prompt
+
+------------------------------------------------------------------------
+
 # 4. Non-Goals
 
 -   No forced daily entry structure\
@@ -187,7 +203,7 @@ Future (not MVP): - Sync to iCloud / Drive\
 
 -   id (uuid)\
 -   title (string)\
--   content (markdown or TipTap JSON)\
+-   content (raw markdown string)\
 -   createdAt (timestamp)\
 -   updatedAt (timestamp)
 
